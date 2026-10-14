@@ -111,6 +111,9 @@ For each measurement, the program displays:
 * Traffic level and traffic direction.
 * Network activity status.
 * Warnings and overall network condition.
+### 📸 Program Output
+
+![Intelligent Network Traffic Analyzer Output](screenshots/output.png)
 
 After all three measurements, the final report displays the number of completed measurements, the peak measurement number, the peak traffic rate, and the overall traffic level.
 
